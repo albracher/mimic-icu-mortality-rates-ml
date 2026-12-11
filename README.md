@@ -46,7 +46,7 @@ Because DuckDB doesn't guarantee row order, my results changed between reruns un
 ## Files
 
 * `mimic_mldl.ipynb`: everything (cohort, features, models, survival, clustering)
-* `slides.pdf`: the presentation
+* `slides`: the presentation
 
 ## Notes
 * One hospital, data from 2001 to 2012
